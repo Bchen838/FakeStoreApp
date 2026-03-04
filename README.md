@@ -5,7 +5,7 @@ A fake store demonstrating knowledge of React using the FakeStoreAPI.
 ## To View
 
 1. Clone the repository:
-   git clone https://github.com/yourusername/fake-store-react.git
+   git clone [https://github.com/yourusername/fake-store-react.git](https://github.com/Bchen838/FakeStoreApp.git)
 
 2. Navigate into the project folder:
    cd fake-store-react
